@@ -84,7 +84,5 @@ QueryGuard AI uses SQL parsing, query validation, table allowlisting and risk cl
 **Note:** This is an academic prototype. It is not a production-grade database security system.
 
 ## Developer
-
 Anup  
 Computer Science and Engineering  
-Canara Engineering College
